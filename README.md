@@ -6,12 +6,12 @@ I build projects in **C, C++, Java, and Bash**, with practical experience in Lin
 
 ## Selected projects
 
-- [**Minishell**](https://github.com/SuVao/minishell) — A Unix shell implementation exploring command execution, processes, and redirections.
-- [**Philosophers**](https://github.com/SuVao/philo) — A concurrency project focused on threads, mutexes, and synchronization.
-- [**Webserver**](https://github.com/SuVao/Webserver) — A C++ HTTP server project.
-- [**Inception**](https://github.com/SuVao/Inception) — A containerized infrastructure project using Docker.
-- [**Fract-ol**](https://github.com/SuVao/fractol) — A graphical exploration of fractals.
-- [**Avaj Launcher**](https://github.com/SuVao/avaj-launcher) — A Java aircraft simulation project.
+- [**Minishell**](https://github.com/SuVao/minishell) — A Unix shell implementation exploring command execution, parsing, processes, and redirections.
+- [**Philosophers**](https://github.com/SuVao/philo) — A concurrency project focused on POSIX threads, mutexes, and synchronisation.
+- [**Push_swap**](https://github.com/SuVao/push_swap) — A constrained sorting project using two stacks and a defined set of operations.
+- [**Fract-ol**](https://github.com/SuVao/fractol) — A C application for rendering and exploring fractals.
+- [**Pipex**](https://github.com/SuVao/pipex) — A Unix process and pipe implementation for command chaining and redirection.
+- [**ft_printf**](https://github.com/SuVao/ft_printf) — A custom formatted-output implementation using variadic arguments.
 
 ## Technologies
 
