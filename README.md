@@ -1,43 +1,31 @@
-# Hi there, I'm Pedro Silva (pesilva-) 👋
+# Pedro Silva
 
-I am a software engineering student at **42 Lisboa**, currently in the final stages of the **Common Core**. My journey focuses on low-level programming, system architecture, and building scalable infrastructure.
+Software developer focused on systems programming, backend development, and infrastructure.
 
----
+I build projects in **C, C++, Java, and Bash**, with practical experience in Linux, Docker, networking, process management, concurrency, and memory management.
 
-### 🎓 42 School Progress
-I have successfully navigated through most of the 42 curriculum and am currently tackling the final challenges of the program.
+## Selected projects
 
-* ⏳ **Final Goals:** Completing `Webserv` (C++ HTTP Server) and `ft_transcendence` (Full-stack Web).
-* ✅ **Background:** Solid foundation in multi-threading (`Philosophers`), systems programming (`Minishell`), and containerization (`Inception`).
+- [**Minishell**](https://github.com/SuVao/minishell) — A Unix shell implementation exploring command execution, parsing, processes, and redirections.
+- [**Philosophers**](https://github.com/SuVao/philo) — A concurrency project focused on POSIX threads, mutexes, and synchronisation.
+- [**Push_swap**](https://github.com/SuVao/push_swap) — A constrained sorting project using two stacks and a defined set of operations.
+- [**Fract-ol**](https://github.com/SuVao/fractol) — A C application for rendering and exploring fractals.
+- [**Pipex**](https://github.com/SuVao/pipex) — A Unix process and pipe implementation for command chaining and redirection.
+- [**ft_printf**](https://github.com/SuVao/ft_printf) — A custom formatted-output implementation using variadic arguments.
 
----
+## Technologies
 
-### 🛠️ Tech Stack
+**Languages:** C · C++ · Java · Bash
 
-* **Languages:**
-    * **C** (System programming, memory management)
-    * **C++** (OOP, Templates, Network programming)
-    * **Shell Script** (Automation, Bash scripting)
-* **Infrastructure:**
-    * **Docker & Docker Compose** (Containerization and orchestration)
-    * **Linux/Unix** (Environment mastery)
-    * **Git** (Version control)
+**Systems & tools:** Linux · Unix · Git · Make · Docker · Docker Compose
 
----
+**Core areas:** Systems programming · Object-oriented programming · Networking · Concurrency · Process management
 
-### 🚀 Key Project Experience
+## Education
 
-* **Concurrency:** Solved complex synchronization issues using threads and mutexes.
-* **Virtualization:** Built complete infrastructures using Docker, managing Nginx, WordPress, and MariaDB.
-* **Systems:** Recreated a functional Shell to understand process management and redirections.
-* **Networking:** Currently developing a non-blocking HTTP server in C++.
+**42 Lisboa** — Software engineering curriculum with a strong focus on peer-to-peer learning and project-based development.
 
----
+## Contact
 
-### 📫 Contact Me
-
-* **Email:** pedro.radon@gmail.com
-* **LinkedIn:** www.linkedin.com/in/pesilva-
-* **Intra 42:** pesilva-
-
----
+- [LinkedIn](https://www.linkedin.com/in/pesilva-)
+- [GitHub](https://github.com/SuVao)
